@@ -1,0 +1,57 @@
+source,candidate,decision,rank,general,specialist,score
+A,D,recommend,1,0.4359,0.45,0.8859
+A,E,recommend,2,0.55,0.0,0.55
+A,B,existing relation,,,,
+A,C,club restriction,,,,
+A,F,incompatible group,,,,
+A,G,incompatible group,,,,
+A,H,incompatible group,,,,
+B,D,recommend,1,0.4239,0.45,0.8739
+B,E,recommend,2,0.4989,0.0,0.4989
+B,A,existing relation,,,,
+B,C,club restriction,,,,
+B,F,incompatible group,,,,
+B,G,incompatible group,,,,
+B,H,incompatible group,,,,
+C,A,club restriction,,,,
+C,B,club restriction,,,,
+C,D,club restriction,,,,
+C,E,club restriction,,,,
+C,F,incompatible group,,,,
+C,G,incompatible group,,,,
+C,H,incompatible group,,,,
+D,A,recommend,1,0.4379,0.45,0.8879
+D,B,recommend,2,0.4244,0.45,0.8744
+D,E,below cutoff,3,0.4379,0.0,0.4379
+D,C,club restriction,,,,
+D,F,incompatible group,,,,
+D,G,incompatible group,,,,
+D,H,incompatible group,,,,
+E,A,recommend,1,0.55,0.0,0.55
+E,B,recommend,2,0.4984,0.0,0.4984
+E,D,below cutoff,3,0.4359,0.0,0.4359
+E,C,club restriction,,,,
+E,F,incompatible group,,,,
+E,G,incompatible group,,,,
+E,H,incompatible group,,,,
+F,A,incompatible group,,,,
+F,B,incompatible group,,,,
+F,C,incompatible group,,,,
+F,D,incompatible group,,,,
+F,E,incompatible group,,,,
+F,G,incompatible group,,,,
+F,H,incompatible group,,,,
+G,H,recommend,1,0.7722,0.0,0.7722
+G,A,incompatible group,,,,
+G,B,incompatible group,,,,
+G,C,incompatible group,,,,
+G,D,incompatible group,,,,
+G,E,incompatible group,,,,
+G,F,incompatible group,,,,
+H,G,recommend,1,0.7678,0.0,0.7678
+H,A,incompatible group,,,,
+H,B,incompatible group,,,,
+H,C,incompatible group,,,,
+H,D,incompatible group,,,,
+H,E,incompatible group,,,,
+H,F,incompatible group,,,,

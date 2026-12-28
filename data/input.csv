@@ -1,0 +1,9 @@
+item,name,category,group,club,price,launch,surface,fit,related,incompatible
+A,Ridge Run,footwear,adult,Oak,100,2025-03-01,trail|road,wide,B,Elm
+B,Ridge Run Pro,footwear,adult,Oak,105,2025-03-02,trail,wide,A,Elm
+C,Ridge Run,footwear,adult,Elm,100,2025-03-01,trail|road,wide,,Oak
+D,Ridge Lite,footwear,adult,Oak,110,2025-03-19,trail,wide,,Elm
+E,Ridge Run,footwear,adult,Oak,100,2025-03-01,indoor,slim,,Elm
+F,Ridge Run,footwear,junior,Oak,95,2025-03-01,trail,wide,,Elm
+G,Hill Pack,bags,adult,Oak,50,2025-02-01,,,,
+H,Hill Mini,bags,adult,Oak,45,2025-02-10,,,,

@@ -1,0 +1,10 @@
+top_k = 2
+specialist_share = 0.45
+date_window = 180
+[general]
+name = 2
+price = 2
+launch = 1
+[footwear]
+surface = 3
+fit = 1
